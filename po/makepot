@@ -1,1 +1,4 @@
 INTLTOOL_EXTRACT="/usr/bin/intltool-extract" XGETTEXT="/usr/bin/xgettext" srcdir=. /usr/bin/intltool-update --gettext-package xviewer --pot
+# intltool only extracts _-prefixed keys, these files are merged with msgfmt (i18n.merge_file) and use plain keys
+/usr/bin/xgettext --join-existing --output=xviewer.pot --from-code=UTF-8 --language=Desktop ../data/xviewer.desktop.in.in
+/usr/bin/xgettext --join-existing --output=xviewer.pot --from-code=UTF-8 ../data/xviewer.appdata.xml.in
